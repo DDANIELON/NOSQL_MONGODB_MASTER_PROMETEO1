@@ -7,7 +7,7 @@ connect();
 const PORT = 3000;
 const server = express();
 
-// Middlewares para procesar el body en formato JSON y urlencoded (necesario para POST y PUT)
+// Middlewares para procesar el body 
 server.use(express.json());
 server.use(express.urlencoded({ extended: true }));
 
