@@ -1,5 +1,5 @@
 const express = require('express');
-const { connect } = require('./utils/db');
+const connect = require('./utils/db');
 const movieRoutes = require('./routes/movie.routes');
 
 connect();
